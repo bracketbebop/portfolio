@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#121713">
+  <meta name="description" content="Jacob Sutherland builds backend tools and self-hosted systems. Explore his projects, skills, and technical notes.">
+  <title>Jacob Sutherland | Developer Portfolio</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preload" href="assets/azeret-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body id="top" data-page="home">
+<svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <symbol id="ui-terminal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 6 5 5-5 5m8 1h7"/></symbol>
+  <symbol id="ui-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="ui-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-2.9-2-6.2-2.2-10-1v14c3.8-1.2 7.1-1 10 1 2.9-2 6.2-2.2 10-1V5c-3.8-1.2-7.1-1-10 1Zm0 0v14"/></symbol>
+  <symbol id="ui-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="ui-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15.5 5.5v-1a1.5 1.5 0 0 0-1.5-1.5H5a2 2 0 0 0-2 2v10a1.5 1.5 0 0 0 1.5 1.5h1"/></symbol>
+  <symbol id="ui-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></symbol>
+  <symbol id="ui-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2.8 9.5 5.4-9.5 5.4-9.5-5.4L12 2.8Zm-9.5 9.3 9.5 5.4 9.5-5.4m-19 4.4 9.5 5.4 9.5-5.4"/></symbol>
+  <symbol id="ui-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.3c3 2 6 3 9 3.6v5.5c0 5.1-3.2 8.5-9 11-5.8-2.5-9-5.9-9-11V5.9c3-.6 6-1.6 9-3.6Z"/><path d="m8.5 12.1 2.3 2.3 4.8-4.7"/></symbol>
+  <symbol id="ui-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5h18M3 12h18M3 17.5h18"/></symbol>
+  <symbol id="ui-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="ui-enter" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 5v8a2 2 0 0 1-2 2H4m5-5-5 5 5 5"/></symbol>
+  <symbol id="ui-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2.5h8l5.5 5.5v12a1.5 1.5 0 0 1-1.5 1.5H6A1.5 1.5 0 0 1 4.5 20V4A1.5 1.5 0 0 1 6 2.5ZM14 3v5h5M8.5 12h7m-7 4h6"/></symbol>
+  <symbol id="ui-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="ui-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5.3 5.3L20 6.5"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#about" aria-label="Jacob Sutherland, home"><span class="brand-mark" aria-hidden="true">&gt;_</span><span>jacob<span class="brand-ext">.sh</span></span></a>
+    <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>
+      <svg class="icon menu-glyph" aria-hidden="true" focusable="false"><use href="#ui-menu"></use></svg><svg class="icon close-glyph" aria-hidden="true" focusable="false"><use href="#ui-close"></use></svg><span>Menu</span>
+    </button>
+    <nav id="main-nav" class="main-nav" aria-label="Primary">
+        <a class="section-link" data-section="about" href="#about" aria-current="location">About</a>
+        <a class="section-link" data-section="skills" href="#skills">Skills</a>
+        <a class="section-link" data-section="projects" href="#projects">Projects</a>
+        <a class="section-link" data-section="blog" href="#blog">Blog</a>
+        <a class="contact-link" data-section="contact" href="#contact"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-mail"></use></svg>Contact me</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" id="about" aria-labelledby="about-title">
+    <img class="hero-art pixel" src="assets/dusk-valley.webp" alt="" width="1040" height="390" fetchpriority="high">
+    <div class="wrap hero-layout">
+      <div class="hero-copy">
+        <p class="command-label"><span aria-hidden="true">$</span> whoami</p>
+        <h1 id="about-title" tabindex="-1">Jacob<br><span>Sutherland<span class="name-period">.</span></span></h1>
+        <p class="role">Software developer &amp; systems tinkerer.</p>
+        <p class="intro">I build backend tools, run AI on my own hardware, and write about what I learn along the way.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-folder"></use></svg>View projects</a>
+          <a class="button button-quiet" href="#blog"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-book"></use></svg>Read blog</a>
+        </div>
+      </div>
+      <div class="editor glass" aria-label="Profile and portfolio terminal">
+  <div class="window-bar">
+    <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span id="editor-title" class="window-title">~/portfolio/about.py</span>
+    <button class="window-copy" type="button" aria-label="Copy Python snippet" title="Copy Python snippet" data-copy-code hidden><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-copy"></use></svg></button>
+  </div>
+  <div class="editor-screen">
+    <pre id="profile-code" aria-label="Python profile"><code><span class="code-line"><span class="line-number" aria-hidden="true">1</span><span class="line-text"><span class="syntax-kw">class</span> <span class="syntax-type">Developer</span>:</span></span>
+<span class="code-line"><span class="line-number" aria-hidden="true">2</span><span class="line-text"><span class="code-indent">    </span><span class="syntax-kw">def</span> <span class="syntax-fn">__init__</span>(self):</span></span>
+<span class="code-line"><span class="line-number" aria-hidden="true">3</span><span class="line-text"><span class="code-indent">        </span>self.<span class="syntax-attr">name</span> <span class="syntax-op">=</span> <span class="syntax-str">&quot;Jacob&quot;</span></span></span>
+<span class="code-line"><span class="line-number" aria-hidden="true">4</span><span class="line-text"><span class="code-indent">        </span>self.<span class="syntax-attr">home</span> <span class="syntax-op">=</span> <span class="syntax-str">&quot;Chicagoland&quot;</span></span></span>
+<span class="code-line"><span class="line-number" aria-hidden="true">5</span><span class="line-text"><span class="code-indent">        </span>self.<span class="syntax-attr">stack</span> <span class="syntax-op">=</span> [</span></span>
+<span class="code-line"><span class="line-number" aria-hidden="true">6</span><span class="line-text"><span class="code-indent">            </span><span class="syntax-str">&quot;Python&quot;</span>, <span class="syntax-str">&quot;Linux&quot;</span>,</span></span>
+<span class="code-line"><span class="line-number" aria-hidden="true">7</span><span class="line-text"><span class="code-indent">            </span><span class="syntax-str">&quot;Docker&quot;</span>, <span class="syntax-str">&quot;FastAPI&quot;</span>,</span></span>
+<span class="code-line"><span class="line-number" aria-hidden="true">8</span><span class="line-text"><span class="code-indent">        </span>]</span></span></code></pre>
+    <div id="shell-output" class="shell-output" tabindex="0" aria-label="Command output" hidden></div>
+  </div>
+  <form id="terminal-form" class="terminal-form" hidden>
+    <label for="command-input"><span aria-hidden="true" class="terminal-chevron">❯</span><span class="visually-hidden">Portfolio command. Type help for commands.</span></label>
+    <input id="command-input" name="command" type="text" spellcheck="false" maxlength="80" autocomplete="off" autocapitalize="none" placeholder="type 'help' to explore">
+    <button class="enter-key" type="submit" title="Run command" aria-label="Run command"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-enter"></use></svg></button>
+  </form>
+</div>
+    </div>
+  </section>
+  <div class="workbench">
+    <section class="wrap section skills-section" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading"><h2 id="skills-title"><span class="section-slashes" aria-hidden="true">//</span> Skills</h2><span class="section-rule" aria-hidden="true"></span></div>
+      <div class="card-grid skill-grid">
+        <article class="skill-card glass tone-copper">
+      <div class="skill-top"><span class="tool-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-code"></use></svg></span><h3>Backend &amp; APIs</h3></div>
+      <p>Request validation, API design, and data modeling.</p>
+      <ul class="tags" aria-label="Tools and technologies"><li>Python</li><li>FastAPI</li><li>SQL</li><li>Pydantic</li></ul>
+    </article>
+        <article class="skill-card glass tone-sage">
+      <div class="skill-top"><span class="tool-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-layers"></use></svg></span><h3>Systems &amp; DevOps</h3></div>
+      <p>Containerized services and shell automation.</p>
+      <ul class="tags" aria-label="Tools and technologies"><li>Docker</li><li>Compose</li><li>Linux</li><li>Bash</li></ul>
+    </article>
+        <article class="skill-card glass tone-lilac">
+      <div class="skill-top"><span class="tool-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-shield"></use></svg></span><h3>Web security</h3></div>
+      <p>HTTP inspection and access-control analysis.</p>
+      <ul class="tags" aria-label="Tools and technologies"><li>Burp Suite</li><li>DevTools</li><li>HTTP</li></ul>
+    </article>
+      </div>
+    </section>
+    <section class="wrap section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading"><h2 id="projects-title"><span class="section-slashes" aria-hidden="true">//</span> Projects</h2><span class="section-rule" aria-hidden="true"></span></div>
+      <div class="card-grid projects-grid">
+        <article class="project-card glass tone-sage">
+      <img class="pixel project-art" src="assets/crt.webp" width="408" height="176" alt="" loading="lazy" decoding="async">
+      <header><h3><a class="card-link" href="projects/local-ai-workbench.html">Local AI Workbench</a></h3></header>
+      <p>A self-hosted chat workspace that runs language models on a laptop GPU.</p>
+      <ul class="tags" aria-label="Tools and technologies"><li>llama.cpp</li><li>Open WebUI</li><li>Docker</li></ul>
+    </article>
+        <article class="project-card glass tone-copper">
+      <img class="pixel project-art" src="assets/stack.webp" width="408" height="176" alt="" loading="lazy" decoding="async">
+      <header><h3><a class="card-link" href="projects/compose-switchboard.html">Compose Switchboard</a></h3></header>
+      <p>A pair of shell commands to start and stop a collection of Compose projects.</p>
+      <ul class="tags" aria-label="Tools and technologies"><li>Bash</li><li>Docker Compose</li><li>Linux</li></ul>
+    </article>
+        <article class="project-card glass tone-lilac">
+      <img class="pixel project-art" src="assets/media.webp" width="408" height="176" alt="" loading="lazy" decoding="async">
+      <header><h3><a class="card-link" href="projects/media-homelab.html">Media Homelab</a></h3></header>
+      <p>A home media library served from a Linux machine with dedicated storage.</p>
+      <ul class="tags" aria-label="Tools and technologies"><li>Jellyfin</li><li>Ubuntu Server</li><li>Docker</li></ul>
+    </article>
+      </div>
+    </section>
+    <section class="wrap section blog-section" id="blog" aria-labelledby="blog-title">
+      <div class="section-heading"><h2 id="blog-title"><span class="section-slashes" aria-hidden="true">//</span> Blog</h2><span class="section-rule" aria-hidden="true"></span></div>
+      <div class="post-list glass">
+        <article class="post-row tone-sage">
+      <span class="post-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-file"></use></svg></span>
+      <div class="post-name"><span class="category">Networking</span><h3><a href="blog/localhost-inside-docker.html">Where does localhost point inside Docker?</a></h3></div>
+      <span class="post-meta"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-book"></use></svg> Read note</span>
+    </article>
+        <article class="post-row tone-copper">
+      <span class="post-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-file"></use></svg></span>
+      <div class="post-name"><span class="category">Shell scripting</span><h3><a href="blog/compose-from-anywhere.html">Running Compose from any directory</a></h3></div>
+      <span class="post-meta"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-book"></use></svg> Read note</span>
+    </article>
+        <article class="post-row tone-lilac">
+      <span class="post-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-file"></use></svg></span>
+      <div class="post-name"><span class="category">Local AI</span><h3><a href="blog/read-only-model-mounts.html">Why I mount model files read-only</a></h3></div>
+      <span class="post-meta"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-book"></use></svg> Read note</span>
+    </article>
+      </div>
+    </section>
+    <section class="wrap section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-scene">
+        <img src="assets/dusk-valley.webp" class="contact-art pixel" alt="" width="1040" height="390" loading="lazy" decoding="async">
+        <div class="contact-glass glass">
+          <div class="contact-copy"><span class="contact-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-mail"></use></svg></span><h2 id="contact-title">Contact me<span aria-hidden="true">.</span></h2>
+          <p>Have a project in mind or a homelab question? Drop me a line.</p></div>
+          <div class="contact-actions">
+            <a class="button button-primary email-link" href="mailto:loremipsum@example.com"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-mail"></use></svg>loremipsum@example.com</a>
+            <button type="button" class="copy-address" data-copy-email hidden><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-copy"></use></svg><span>Copy address</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="page-footer">
+  <div class="wrap footer-inner">
+    <a class="brand" href="#about" aria-label="Jacob Sutherland, home"><span class="brand-mark" aria-hidden="true">&gt;_</span><span>jacob<span class="brand-ext">.sh</span></span></a>
+    <small>© 2026 Jacob Sutherland</small>
+    <a class="top-link" href="#top">Back to top</a>
+  </div>
+</footer>
+<div id="announcer" class="visually-hidden" role="status" aria-atomic="true"></div>
+</body>
+</html>
