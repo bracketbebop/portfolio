@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#121713">
-  <meta name="description" content="A self-hosted chat workspace that runs language models on a laptop GPU.">
-  <title>Local AI Workbench | Jacob Sutherland</title>
+  <meta name="description" content="A small Asteroids clone.">
+  <title>Asteroids | Jacob Sutherland</title>
   <link rel="icon" href="../assets/favicon.png" type="image/png">
   <link rel="preload" href="../assets/azeret-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../styles.css">
@@ -49,14 +49,12 @@
   <article class="detail-wrap">
     <a class="index-link" href="../index.html#projects"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-folder"></use></svg>Projects</a>
     <p class="detail-category">Project notes</p>
-    <h1>Local AI Workbench</h1>
-    <p class="detail-intro">A browser-based workspace for experimenting with local language models. The inference server, chat interface, and search service each have their own job.</p>
-    <ul class="tags" aria-label="Tools and technologies"><li>llama.cpp</li><li>Open WebUI</li><li>Docker</li></ul>
-    <img class="detail-art pixel" src="../assets/crt.webp" width="408" height="176" alt="">
-    <div class="prose"><section><h2>The setup</h2><p>llama.cpp serves the model. Open WebUI provides the conversation history and chat interface. SearXNG adds a search service to the same Docker network. The model files live in a host directory that the inference container mounts read-only.</p></section>
-<section><h2>Following a request</h2><p>A message starts in the browser, passes through Open WebUI, and reaches the model through an OpenAI-compatible endpoint. Inside the Compose network, Open WebUI addresses the server by its service name.</p><pre><code>OPENAI_API_BASE_URL=http://llama-server:8080/v1</code></pre></section>
-<section><h2>What I can change</h2><p>Keeping the model files separate from the interface lets me try a different model while keeping past conversations. I can also stop the inference service when I need the GPU for another task.</p></section></div>
-    <p class="repository"><span>Repository URL</span><code>loremipsum</code></p>
+    <h1>Asteroids</h1>
+    <p class="detail-intro">A small Asteroids-style arcade game built with Python and Pygame. Pilot the ship, avoid incoming asteroids, and shoot them to split or destroy them. The game ends when the player collides with an asteroid.</p>
+    <ul class="tags" aria-label="Tools and technologies"><li>Python</li><li>Pygame</li><li>UV</li></ul>
+    <img class="detail-art pixel" src="../assets/asteroids.png" width="408" height="176" alt="">
+
+    <p class="repository"><img src="../assets/github.png" width="25px" height="25px"><a class="section-link" href="https://github.com/bracketbebop/asteroids">Github Repo</p>
     <div class="article-end"><a class="button button-quiet" href="../index.html#projects"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-folder"></use></svg>All projects</a></div>
   </article>
 </main>

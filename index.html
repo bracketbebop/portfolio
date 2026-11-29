@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#121713">
   <meta name="description" content="Jacob Sutherland builds backend tools and self-hosted systems. Explore his projects, skills, and technical notes.">
   <title>Jacob Sutherland | Developer Portfolio</title>
-  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="icon" href="assets/terminal_2.svg" type="svg">
   <link rel="preload" href="assets/azeret-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <script defer src="app.js"></script>
@@ -47,19 +47,19 @@
 </header>
 <main id="main">
   <section class="hero" id="about" aria-labelledby="about-title">
-    <img class="hero-art pixel" src="assets/dusk-valley.webp" alt="" width="1040" height="390" fetchpriority="high">
+    <img class="hero-art" src="assets/ascii-header.png" alt="" width="2061" height="763" fetchpriority="high">
     <div class="wrap hero-layout">
       <div class="hero-copy">
         <p class="command-label"><span aria-hidden="true">$</span> whoami</p>
         <h1 id="about-title" tabindex="-1">Jacob<br><span>Sutherland<span class="name-period">.</span></span></h1>
-        <p class="role">Software developer &amp; systems tinkerer.</p>
-        <p class="intro">I build backend tools, run AI on my own hardware, and write about what I learn along the way.</p>
+        <p class="role">Software developer &amp; Security Analyst</p>
+        <p class="intro">I build fullstack applications, security tooling, tinker in systems, and write about what I learn along the way.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#projects"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-folder"></use></svg>View projects</a>
           <a class="button button-quiet" href="#blog"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-book"></use></svg>Read blog</a>
         </div>
       </div>
-      <div class="editor glass" aria-label="Profile and portfolio terminal">
+      <div class="editor glass portfolio-window" aria-label="Profile and portfolio terminal">
   <div class="window-bar">
     <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
     <span id="editor-title" class="window-title">~/portfolio/about.py</span>
@@ -86,33 +86,33 @@
   </section>
   <div class="workbench">
     <section class="wrap section skills-section" id="skills" aria-labelledby="skills-title">
-      <div class="section-heading"><h2 id="skills-title"><span class="section-slashes" aria-hidden="true">//</span> Skills</h2><span class="section-rule" aria-hidden="true"></span></div>
+      <div class="section-heading"><h2 id="skills-title"><span class="section-slashes" aria-hidden="true">#</span> Skills</h2><span class="section-rule" aria-hidden="true"></span></div>
       <div class="card-grid skill-grid">
         <article class="skill-card glass tone-copper">
       <div class="skill-top"><span class="tool-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-code"></use></svg></span><h3>Backend &amp; APIs</h3></div>
       <p>Request validation, API design, and data modeling.</p>
-      <ul class="tags" aria-label="Tools and technologies"><li>Python</li><li>FastAPI</li><li>SQL</li><li>Pydantic</li></ul>
+      <ul class="tags" aria-label="Tools and technologies"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Pydantic</li></ul>
     </article>
         <article class="skill-card glass tone-sage">
       <div class="skill-top"><span class="tool-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-layers"></use></svg></span><h3>Systems &amp; DevOps</h3></div>
-      <p>Containerized services and shell automation.</p>
-      <ul class="tags" aria-label="Tools and technologies"><li>Docker</li><li>Compose</li><li>Linux</li><li>Bash</li></ul>
+      <p>Automated testing, health checks, integration, and secure container managment.</p>
+      <ul class="tags" aria-label="Tools and technologies"><li>Docker</li><li>Kubernetes</li><li>Linux</li><li>Bash</li><li>Git CI/CD</li></ul>
     </article>
         <article class="skill-card glass tone-lilac">
       <div class="skill-top"><span class="tool-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-shield"></use></svg></span><h3>Web security</h3></div>
-      <p>HTTP inspection and access-control analysis.</p>
-      <ul class="tags" aria-label="Tools and technologies"><li>Burp Suite</li><li>DevTools</li><li>HTTP</li></ul>
+      <p>App/network vulnerability monitoring and testing.</p>
+      <ul class="tags" aria-label="Tools and technologies"><li>Burp Suite</li><li>Metasploit</li><li>Packet Tracer</li></ul>
     </article>
       </div>
     </section>
     <section class="wrap section projects-section" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading"><h2 id="projects-title"><span class="section-slashes" aria-hidden="true">//</span> Projects</h2><span class="section-rule" aria-hidden="true"></span></div>
+      <div class="section-heading"><h2 id="projects-title"><span class="section-slashes" aria-hidden="true">#</span> Projects</h2><span class="section-rule" aria-hidden="true"></span></div>
       <div class="card-grid projects-grid">
         <article class="project-card glass tone-sage">
-      <img class="pixel project-art" src="assets/crt.webp" width="408" height="176" alt="" loading="lazy" decoding="async">
-      <header><h3><a class="card-link" href="projects/local-ai-workbench.html">Local AI Workbench</a></h3></header>
-      <p>A self-hosted chat workspace that runs language models on a laptop GPU.</p>
-      <ul class="tags" aria-label="Tools and technologies"><li>llama.cpp</li><li>Open WebUI</li><li>Docker</li></ul>
+      <img class="pixel project-art" src="assets/asteroids.png" width="408" height="176" alt="" loading="lazy" decoding="async">
+      <header><h3><a class="card-link" href="projects/Asteroids.html">Asteroids</a></h3></header>
+      <p>A small Asteroids-style arcade game built with Python and Pygame. Pilot the ship, avoid incoming asteroids, and shoot them to split or destroy them. The game ends when the player collides with an asteroid.</p>
+      <ul class="tags" aria-label="Tools and technologies"><li>Python</li><li>Pygame</li><li>UV</li></ul>
     </article>
         <article class="project-card glass tone-copper">
       <img class="pixel project-art" src="assets/stack.webp" width="408" height="176" alt="" loading="lazy" decoding="async">
@@ -129,7 +129,7 @@
       </div>
     </section>
     <section class="wrap section blog-section" id="blog" aria-labelledby="blog-title">
-      <div class="section-heading"><h2 id="blog-title"><span class="section-slashes" aria-hidden="true">//</span> Blog</h2><span class="section-rule" aria-hidden="true"></span></div>
+      <div class="section-heading"><h2 id="blog-title"><span class="section-slashes" aria-hidden="true">#</span> Blogs</h2><span class="section-rule" aria-hidden="true"></span></div>
       <div class="post-list glass">
         <article class="post-row tone-sage">
       <span class="post-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-file"></use></svg></span>
@@ -150,13 +150,23 @@
     </section>
     <section class="wrap section contact-section" id="contact" aria-labelledby="contact-title">
       <div class="contact-scene">
-        <img src="assets/dusk-valley.webp" class="contact-art pixel" alt="" width="1040" height="390" loading="lazy" decoding="async">
-        <div class="contact-glass glass">
-          <div class="contact-copy"><span class="contact-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-mail"></use></svg></span><h2 id="contact-title">Contact me<span aria-hidden="true">.</span></h2>
-          <p>Have a project in mind or a homelab question? Drop me a line.</p></div>
-          <div class="contact-actions">
-            <a class="button button-primary email-link" href="mailto:loremipsum@example.com"><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-mail"></use></svg>loremipsum@example.com</a>
-            <button type="button" class="copy-address" data-copy-email hidden><svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-copy"></use></svg><span>Copy address</span></button>
+        <img class="contact-art" src="assets/ascii-header.png" alt="" width="2061" height="763" loading="lazy" decoding="async">
+        <div class="contact-terminal glass portfolio-window">
+          <div class="window-bar" aria-hidden="true">
+            <span class="window-dots"><i></i><i></i><i></i></span>
+            <span class="window-title"><svg class="icon" focusable="false"><use href="#ui-terminal"></use></svg>Terminal — bash</span>
+          </div>
+          <div class="contact-screen">
+            <p class="contact-command" aria-hidden="true"><span>~/portfolio $</span> cat contact.txt</p>
+            <h2 id="contact-title">Contact me<span aria-hidden="true">.</span></h2>
+            <p class="contact-note">Have a project in mind or just want to chat? Drop me a line.</p>
+            <div class="contact-actions">
+              <a class="email-link" href="mailto:Bracketbebop@pm.me">Bracketbebop@pm.me</a>
+              <button type="button" class="copy-address" data-copy-email hidden>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#ui-copy"></use></svg>
+                <span>Copy address</span>
+              </button>
+            </div>
           </div>
         </div>
       </div>
