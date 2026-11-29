@@ -2,7 +2,7 @@
 
 A responsive developer portfolio built with plain HTML, CSS, and JavaScript. It includes a terminal-style introduction, skills, project cards and write-ups, blog posts, and contact information.
 
-## Run locally
+## Run Locally
 
 From this directory, start a local web server:
 
@@ -12,7 +12,7 @@ python3 -m http.server 8000
 
 Open [http://localhost:8000](http://localhost:8000) in a browser, then press `Ctrl+C` to stop the server.
 
-## Project structure
+## Project Structure
 
 - `index.html` — portfolio landing page and sections
 - `styles.css` — layout, responsive styles, and theme
@@ -28,3 +28,7 @@ The site has no build step or package dependencies.
 - Update `blogs` implementation to integrate posts via PostgreSQL, rather than static HTML pages
 - Replace place-holder content (lorem ipsum and images)
 - Rewrite in React (TBA)
+
+## Screenshot Of Current Version
+
+![Alt text](screenshot.png "portfolio screenshot")
