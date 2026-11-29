@@ -22,3 +22,9 @@ Open [http://localhost:8000](http://localhost:8000) in a browser, then press `Ct
 - `assets/` — local font, illustrations, and icons
 
 The site has no build step or package dependencies.
+
+## Work In Progress
+### Tasks:
+- Update `blogs` implementation to integrate posts via PostgreSQL, rather than static HTML pages
+- Replace place-holder content (lorem ipsum and images)
+- Rewrite in React (TBA)
