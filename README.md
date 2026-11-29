@@ -31,4 +31,4 @@ The site has no build step or package dependencies.
 
 ## Screenshot Of Current Version
 
-![Alt text](screenshot.png "portfolio screenshot")
+![Alt text](portfolio_screenshot.png "portfolio screenshot")
